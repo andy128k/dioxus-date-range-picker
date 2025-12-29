@@ -1,0 +1,23 @@
+.date-range-picker__popup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.date-range-picker__choices {
+  display: flex;
+  gap: 10px;
+}
+
+.date-range-picker__presets {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.date-range-picker__buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
